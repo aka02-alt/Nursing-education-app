@@ -1,0 +1,8 @@
+{
+  "name": "Remix مساعد أستاذ التمريض الذكي",
+  "description": "منصة أكاديمية ذكية باللغة العربية لأعضاء هيئة التدريس بكلية التمريض لتوليد الحالات السريرية وخطط الرعاية، وبناء أسئلة الاختبارات على نمط NCLEX، وتقييم الطلاب إكلينيكياً.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
